@@ -1,0 +1,481 @@
+body {
+    overflow-x: hidden;
+}
+
+.box {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    background: white;
+}
+
+.a1 img {
+    width: 120px;
+    height: auto;
+}
+
+.a2 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.a2 div {
+    font-size: 14px;
+    color: #263b36;
+    cursor: pointer;
+}
+
+.a2 div:first-child {
+    color: #48b995;
+}
+
+
+/* Қисми аввал */
+
+.box1 {
+    width: 100%;
+    padding: 70px 20px;
+    background: #fafafa;
+}
+
+.a3 {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.a4 {
+    width: 45%;
+}
+
+.a4 h1 {
+    font-size: 30px;
+    color: #18352e;
+    margin-bottom: 15px;
+}
+
+.a4 p {
+    font-size: 15px;
+    color: #888;
+    margin-bottom: 20px;
+}
+
+.a4 button {
+    padding: 13px 25px;
+    background: #69b99d;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.a5 {
+    width: 55%;
+    height: 300px;
+    position: relative;
+}
+
+.a6 {
+    width: 90%;
+    height: 270px;
+    background: #c8f3e7;
+    position: absolute;
+    right: 0;
+    top: -35px;
+}
+
+.a5 img {
+    width: 90%;
+    height: 250px;
+    object-fit: cover;
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+
+/* Қисми Sobre nós */
+
+.box2 {
+    width: 100%;
+    padding: 130px 20px;
+    background: white;
+}
+
+.a7 {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.a8 {
+    width: 45%;
+    height: 340px;
+    position: relative;
+}
+
+.a9 {
+    width: 65%;
+    height: 28px;
+    background: #c8f3e7;
+    position: absolute;
+    top: -28px;
+    left: 0;
+}
+
+.a8 img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    position: relative;
+    border-radius: 3px;
+}
+
+.a10 {
+    width: 55%;
+}
+
+.a10 h1 {
+    font-size: 32px;
+    color: #18352e;
+    margin-bottom: 15px;
+}
+
+.a10 p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #888888;
+    margin-bottom: 20px;
+}
+
+
+/* Қисми Serviços */
+
+.box3 {
+    width: 100%;
+    background: #fafafa;
+    padding: 100px 20px 130px;
+    border-top: 1px solid #c8f3e7;
+    border-bottom: 1px solid #c8f3e7;
+}
+
+.a11 {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.a12 {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.a12 h1 {
+    font-size: 32px;
+    color: #18352e;
+    margin-bottom: 15px;
+}
+
+.a12 p {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #263b36;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.a12 span {
+    color: #69b99d;
+    font-weight: bold;
+}
+
+.a13 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.a14,
+.a15,
+.a16 {
+    width: 33.33%;
+    min-height: 290px;
+    background: white;
+    text-align: center;
+    padding: 45px 30px;
+    border-bottom: 4px solid #69b99d;
+    box-shadow: 0 2px 15px #00000010;
+}
+
+.a14 img,
+.a15 img,
+.a16 img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.a14 h2,
+.a15 h2,
+.a16 h2 {
+    font-size: 21px;
+    color: #18352e;
+    margin-bottom: 15px;
+}
+
+.a14 p,
+.a15 p,
+.a16 p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #888888;
+}
+
+
+/* Қисми Depoimentos */
+
+.box4 {
+    width: 100%;
+    padding: 130px 20px;
+    background: white;
+    border-bottom: 1px solid #c8f3e7;
+}
+
+.a17 {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.a17 h1 {
+    font-size: 32px;
+    color: #18352e;
+    text-align: center;
+    line-height: 1.4;
+    margin-bottom: 55px;
+}
+
+.a18 {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.a19,
+.a21 {
+    width: 50%;
+    background: white;
+    padding: 40px;
+    box-shadow: 0 2px 15px #00000010;
+}
+
+.a19 > p,
+.a21 > p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #18352e;
+}
+
+.a19 > p span,
+.a21 > p span {
+    color: #69b99d;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.a20,
+.a22 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.a20 img,
+.a22 img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.a20 p,
+.a22 p {
+    font-size: 14px;
+    color: #888888;
+}
+
+.a23 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    margin-top: 45px;
+}
+
+.a24,
+.a25,
+.a26 {
+    width: 11px;
+    height: 11px;
+    background: #dddddd;
+    border-radius: 50%;
+}
+
+.a24 {
+    background: #69b99d;
+}
+
+
+/* Қисми тамос */
+
+.box5 {
+    width: 100%;
+    background: #fafafa;
+    padding: 100px 20px;
+}
+
+.a27 {
+    max-width: 916px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.a28 {
+    width: 350px;
+}
+
+.a28 h2 {
+    font-size: 30px;
+    color: #102820;
+    margin-bottom: 15px;
+    line-height: 1.4;
+}
+
+.a28 p {
+    font-size: 15px;
+    color: #888;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.a29 {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.a30,
+.a31,
+.a32 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.a30 img,
+.a31 img,
+.a32 img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.a30 p,
+.a31 p,
+.a32 p {
+    font-size: 14px;
+    color: #888;
+    margin: 0;
+}
+
+.a33 {
+    width: 195px;
+    height: 42px;
+    background: #69b99d;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.a33 img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+
+/* Қисми охир */
+
+.box6 {
+    width: 100%;
+    background: #69b99d;
+    padding: 40px 20px;
+}
+
+.a34 {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.a35 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.a35 img {
+    width: 210px;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+.a35 p {
+    color: white;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.a36 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.a36 img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
